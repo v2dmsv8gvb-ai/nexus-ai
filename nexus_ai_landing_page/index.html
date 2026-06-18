@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nexus AI - Join the Waitlist</title>
+<style>
+body{margin:0;font-family:Inter,Arial,sans-serif;background:#0b1020;color:white}
+.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:40px;text-align:center}
+.wrap{max-width:900px}
+h1{font-size:4rem;margin:0}
+.grad{background:linear-gradient(90deg,#7c3aed,#06b6d4);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+p{opacity:.85;font-size:1.2rem}
+form{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:25px}
+input{padding:14px;border-radius:10px;border:none;width:320px}
+button{padding:14px 24px;border:none;border-radius:10px;cursor:pointer;background:linear-gradient(90deg,#7c3aed,#06b6d4);color:white}
+.cardwrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;padding:40px}
+.card{background:rgba(255,255,255,.06);padding:20px;border-radius:16px}
+</style>
+</head>
+<body>
+<section class="hero">
+<div class="wrap">
+<h1>Meet <span class="grad">Nexus AI</span></h1>
+<p>Your AI team in one workspace. Research, write, analyze and automate.</p>
+<form onsubmit="event.preventDefault();alert('Connect this form to Supabase or another backend to collect emails.');">
+<input type="email" placeholder="Enter your email" required>
+<button>Join Waitlist</button>
+</form>
+<div class="cardwrap">
+<div class="card"><h3>Research Agent</h3><p>Find answers instantly.</p></div>
+<div class="card"><h3>Writing Agent</h3><p>Create content fast.</p></div>
+<div class="card"><h3>Analytics Agent</h3><p>Turn data into decisions.</p></div>
+</div>
+</div>
+</section>
+</body>
+</html>
